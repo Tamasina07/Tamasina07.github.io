@@ -483,6 +483,7 @@ special {
     -moz-text-size-adjust: none;
     -webkit-text-size-adjust: none;
     text-size-adjust: none;
+    text-shadow: #0000002e 1px 1px 2px;
 }
 
 a img{
